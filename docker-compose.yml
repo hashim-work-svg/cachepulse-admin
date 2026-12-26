@@ -1,0 +1,19 @@
+services:
+  phpcacheadmin:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - "./:/var/www/html/"
+    environment:
+      - PCA_REDIS_0_HOST=redis
+      - PCA_REDIS_0_PORT=6379
+      - PCA_MEMCACHED_0_HOST=memcached
+      - PCA_MEMCACHED_0_PORT=11211
+    depends_on:
+      - redis
+      - memcached
+  redis:
+    image: redis:8-alpine
+  memcached:
+    image: memcached:alpine

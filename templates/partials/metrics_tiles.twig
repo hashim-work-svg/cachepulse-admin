@@ -1,0 +1,10 @@
+{% import 'components/macros.twig' as macros %}
+<div class="mb-2 text-xs text-gray-600 dark:text-gray-300">
+    Latest sample: <span id="metrics_sample_time" class="font-semibold">-</span>
+</div>
+
+<div class="grid grid-cols-2 gap-4 mb-4 xl:grid-cols-4">
+    {% for tile in tiles %}
+        {{ macros.tile(tile) }}
+    {% endfor %}
+</div>

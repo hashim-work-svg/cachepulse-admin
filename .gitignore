@@ -1,0 +1,15 @@
+.idea
+.DS_Store
+tmp
+vendor
+composer.lock
+node_modules
+package-lock.json
+/config.php
+/.env
+/.env.*
+!/.env.example
+.phpunit.result.cache
+.ide_helper.php
+rector.php
+.twig-cs-fixer.cache

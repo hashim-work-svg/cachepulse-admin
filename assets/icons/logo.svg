@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 48" fill="none">
+  <defs>
+    <linearGradient id="cp-grad" x1="0" y1="0" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="3" width="42" height="42" rx="10" fill="url(#cp-grad)"/>
+  <path d="M10 25H16L20 14L25 34L29 22L32 25H36" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="31" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6" fill="#0F172A">Cache<tspan fill="#0D9488">Pulse</tspan> <tspan font-weight="500" font-size="20" fill="#64748B">Admin</tspan></text>
+</svg>
